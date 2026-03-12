@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Backend/">
+    <Project Path="src/Backend/MyRecipeBook.API/MyRecipeBook.API.csproj" Id="8240c4d0-40be-4ded-a678-758d81c96317" />
+    <Project Path="src/Backend/MyRecipeBook.Application/MyRecipeBook.Application.csproj" Id="7a709a4e-858a-4b0a-abaf-426ddab960d8" />
+    <Project Path="src/Backend/MyRecipeBook.Domain/MyRecipeBook.Domain.csproj" Id="083ec7fe-ad98-437b-b9ee-6f3616290fb7" />
+    <Project Path="src/Backend/MyRecipeBook.Infrastructure/MyRecipeBook.Infrastructure.csproj" Id="dc12fdf4-cd77-4b59-a3ed-0ae5a3f00f6f" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="src/Shared/MyRecipeBook.Communication/MyRecipeBook.Communication.csproj" Id="ed98601f-9045-49cd-94e7-46b6ef644a6d" />
+    <Project Path="src/Shared/MyRecipeBook.Exceptions/MyRecipeBook.Exceptions.csproj" Id="607f9ca3-b1fb-46e9-9174-11287f70d05a" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CommonTestUtilities/CommonTestUtilities.csproj" Id="5d426ed0-503b-4f82-b268-c719e2158ad6" />
+    <Project Path="tests/UseCases.Test/UseCases.Test.csproj" Id="12f1cddf-1754-4ea2-add0-62180459dba4" />
+    <Project Path="tests/Validators.Test/Validators.Test.csproj" Id="2000f1b0-788d-4573-8140-0907f49b57f0" />
+    <Project Path="tests/WebApi.Test/WebApi.Test.csproj" Id="eee30647-18fe-4e91-9e7d-7120fdb59b40" />
+  </Folder>
+</Solution>
